@@ -1,0 +1,76 @@
+company,year,variable,value,unit,basis,source_id,page,status
+Oemeta Chemische Werke,2023,stationary_energy_excl_vehicles,1062.0,MWh,VSME total = electricity + gas + oil (vehicles excluded),S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2023,natural_gas,726.0,MWh,VSME,S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2023,electricity,336.0,MWh,VSME; incl. own PV/CHP generation,S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2023,heating_oil,0.0,MWh,VSME,S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2023,vehicle_fuels,817.0,MWh,VSME (outside energy boundary),S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2023,scope1_incl_vehicles,338.0,t CO2e,"VSME, incl. vehicles",S33,PDF p.11,V
+Oemeta Chemische Werke,2023,scope2_reported,33.0,t CO2e,VSME; market/location basis NOT stated,S33,PDF p.11,V
+Follmann Chemie,2023,stationary_energy_excl_vehicles,24364.0,MWh,DNK total minus vehicle fuels,S11,GRI SRS-302-1 table,D
+Follmann Chemie,2023,natural_gas,18804.0,MWh,DNK,S11,GRI SRS-302-1 table,V
+Follmann Chemie,2023,electricity,4934.0,MWh,DNK; purchased electricity (CHP self-generation fuelled by gas),S11,GRI SRS-302-1 table,V
+Follmann Chemie,2023,heating_oil,147.0,MWh,DNK,S11,GRI SRS-302-1 table,V
+Follmann Chemie,2023,lpg,465.0,MWh,DNK,S11,GRI SRS-302-1 table,V
+Follmann Chemie,2023,vehicle_fuels,3576.0,MWh,DNK,S11,GRI SRS-302-1 table,V
+Follmann Chemie,2023,scope1_incl_vehicles,4503.0,t CO2e,"DNK, incl. vehicles",S11,GRI SRS-305-1/305-2 table,V
+Follmann Chemie,2023,scope1_vehicles,945.0,t CO2e,DNK,S11,GRI SRS-305-1/305-2 table,V
+Follmann Chemie,2023,scope2_market,0.0,t CO2e,DNK market-based,S11,GRI SRS-305-1/305-2 table,V
+Follmann Chemie,2023,scope2_location,1579.0,t CO2e,DNK location-based,S11,GRI SRS-305-1/305-2 table,V
+Oemeta Chemische Werke,2024,stationary_energy_excl_vehicles,1100.0,MWh,VSME total = electricity + gas + oil (vehicles excluded),S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2024,natural_gas,764.0,MWh,VSME,S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2024,electricity,334.0,MWh,VSME; incl. own PV/CHP generation,S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2024,heating_oil,2.0,MWh,VSME,S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2024,vehicle_fuels,603.0,MWh,VSME (outside energy boundary),S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2024,scope1_incl_vehicles,348.0,t CO2e,"VSME, incl. vehicles",S33,PDF p.11,V
+Oemeta Chemische Werke,2024,scope2_reported,7.0,t CO2e,VSME; market/location basis NOT stated,S33,PDF p.11,V
+Follmann Chemie,2024,stationary_energy_excl_vehicles,24785.0,MWh,DNK total minus vehicle fuels,S11,GRI SRS-302-1 table,D
+Follmann Chemie,2024,natural_gas,18778.0,MWh,DNK,S11,GRI SRS-302-1 table,V
+Follmann Chemie,2024,electricity,5327.0,MWh,DNK; purchased electricity (CHP self-generation fuelled by gas),S11,GRI SRS-302-1 table,V
+Follmann Chemie,2024,heating_oil,158.0,MWh,DNK,S11,GRI SRS-302-1 table,V
+Follmann Chemie,2024,lpg,503.0,MWh,DNK,S11,GRI SRS-302-1 table,V
+Follmann Chemie,2024,vehicle_fuels,3764.0,MWh,DNK,S11,GRI SRS-302-1 table,V
+Follmann Chemie,2024,scope1_incl_vehicles,4575.0,t CO2e,"DNK, incl. vehicles",S11,GRI SRS-305-1/305-2 table,V
+Follmann Chemie,2024,scope1_vehicles,996.0,t CO2e,DNK,S11,GRI SRS-305-1/305-2 table,V
+Follmann Chemie,2024,scope2_market,0.0,t CO2e,DNK market-based,S11,GRI SRS-305-1/305-2 table,V
+Follmann Chemie,2024,scope2_location,1587.0,t CO2e,DNK location-based,S11,GRI SRS-305-1/305-2 table,V
+Oemeta Chemische Werke,2025,stationary_energy_excl_vehicles,1035.0,MWh,VSME total = electricity + gas + oil (vehicles excluded),S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2025,natural_gas,678.0,MWh,VSME,S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2025,electricity,351.0,MWh,VSME; incl. own PV/CHP generation,S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2025,heating_oil,5.0,MWh,VSME,S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2025,vehicle_fuels,614.0,MWh,VSME (outside energy boundary),S33,PDF p.10 (printed p.9),V
+Oemeta Chemische Werke,2025,scope1_incl_vehicles,295.0,t CO2e,"VSME, incl. vehicles",S33,PDF p.11,V
+Oemeta Chemische Werke,2025,scope2_reported,10.0,t CO2e,VSME; market/location basis NOT stated,S33,PDF p.11,V
+Follmann Chemie,2025,stationary_energy_excl_vehicles,25275.0,MWh,DNK total minus vehicle fuels,S11,GRI SRS-302-1 table,D
+Follmann Chemie,2025,natural_gas,19205.0,MWh,DNK,S11,GRI SRS-302-1 table,V
+Follmann Chemie,2025,electricity,5451.0,MWh,DNK; purchased electricity (CHP self-generation fuelled by gas),S11,GRI SRS-302-1 table,V
+Follmann Chemie,2025,heating_oil,112.0,MWh,DNK,S11,GRI SRS-302-1 table,V
+Follmann Chemie,2025,lpg,481.0,MWh,DNK,S11,GRI SRS-302-1 table,V
+Follmann Chemie,2025,vehicle_fuels,3280.0,MWh,DNK,S11,GRI SRS-302-1 table,V
+Follmann Chemie,2025,scope1_incl_vehicles,4667.0,t CO2e,"DNK, incl. vehicles and 162 t refrigerant leaks (first reported 2025)",S11,GRI SRS-305-1/305-2 table,V
+Follmann Chemie,2025,scope1_vehicles,863.0,t CO2e,DNK,S11,GRI SRS-305-1/305-2 table,V
+Follmann Chemie,2025,scope2_market,0.0,t CO2e,DNK market-based,S11,GRI SRS-305-1/305-2 table,V
+Follmann Chemie,2025,scope2_location,1593.0,t CO2e,DNK location-based,S11,GRI SRS-305-1/305-2 table,V
+Oemeta Chemische Werke,2023,gas_share_of_stationary_energy,68.4,%,natural gas / stationary energy,derived,,D
+Oemeta Chemische Werke,2023,scope1_per_MWh_fuel_incl_vehicles,0.219,t CO2e/MWh,Scope 1 / (gas + oil + LPG + vehicle fuels),derived,,D
+Oemeta Chemische Werke,2023,index_stationary_energy_2023_100,100.0,2023 = 100,,derived,,D
+Oemeta Chemische Werke,2023,index_scope1_2023_100,100.0,2023 = 100,,derived,,D
+Oemeta Chemische Werke,2024,gas_share_of_stationary_energy,69.5,%,natural gas / stationary energy,derived,,D
+Oemeta Chemische Werke,2024,scope1_per_MWh_fuel_incl_vehicles,0.254,t CO2e/MWh,Scope 1 / (gas + oil + LPG + vehicle fuels),derived,,D
+Oemeta Chemische Werke,2024,index_stationary_energy_2023_100,103.6,2023 = 100,,derived,,D
+Oemeta Chemische Werke,2024,index_scope1_2023_100,103.0,2023 = 100,,derived,,D
+Oemeta Chemische Werke,2025,gas_share_of_stationary_energy,65.5,%,natural gas / stationary energy,derived,,D
+Oemeta Chemische Werke,2025,scope1_per_MWh_fuel_incl_vehicles,0.227,t CO2e/MWh,Scope 1 / (gas + oil + LPG + vehicle fuels),derived,,D
+Oemeta Chemische Werke,2025,index_stationary_energy_2023_100,97.5,2023 = 100,,derived,,D
+Oemeta Chemische Werke,2025,index_scope1_2023_100,87.3,2023 = 100,,derived,,D
+Follmann Chemie,2023,gas_share_of_stationary_energy,77.2,%,natural gas / stationary energy,derived,,D
+Follmann Chemie,2023,scope1_per_MWh_fuel_incl_vehicles,0.196,t CO2e/MWh,Scope 1 / (gas + oil + LPG + vehicle fuels),derived,,D
+Follmann Chemie,2023,index_stationary_energy_2023_100,100.0,2023 = 100,,derived,,D
+Follmann Chemie,2023,index_scope1_2023_100,100.0,2023 = 100,,derived,,D
+Follmann Chemie,2024,gas_share_of_stationary_energy,75.8,%,natural gas / stationary energy,derived,,D
+Follmann Chemie,2024,scope1_per_MWh_fuel_incl_vehicles,0.197,t CO2e/MWh,Scope 1 / (gas + oil + LPG + vehicle fuels),derived,,D
+Follmann Chemie,2024,index_stationary_energy_2023_100,101.7,2023 = 100,,derived,,D
+Follmann Chemie,2024,index_scope1_2023_100,101.6,2023 = 100,,derived,,D
+Follmann Chemie,2025,gas_share_of_stationary_energy,76.0,%,natural gas / stationary energy,derived,,D
+Follmann Chemie,2025,scope1_per_MWh_fuel_incl_vehicles,0.202,t CO2e/MWh,Scope 1 / (gas + oil + LPG + vehicle fuels),derived,,D
+Follmann Chemie,2025,index_stationary_energy_2023_100,103.7,2023 = 100,,derived,,D
+Follmann Chemie,2025,index_scope1_2023_100,103.6,2023 = 100,,derived,,D

@@ -1,0 +1,108 @@
+company,year,indicator,value,unit,data_type,formula,basis,quality,notes
+Worlée-Chemie,2016,total_energy_check,33187.911,MWh,Derived (researcher calculation),fuel + electricity + purchased heat,S01-S04,B,"Reported total 33,187.8 MWh; difference +0.1 MWh (rounding)"
+Worlée-Chemie,2016,production_volume_derived,56538.17887563884,t,Derived (researcher calculation),total energy (kWh) / reported intensity (kWh/kg) / 1000,S01-S04,C,Back-calculated; intensity printed to 3 decimals -> approx. +/-0.1% precision. Not a published production figure.
+Worlée-Chemie,2016,electricity_share,0.26362198572847806,fraction,Derived (researcher calculation),electricity / total,S01-S04,B,
+Worlée-Chemie,2016,fuel_share,0.6998913851492491,fraction,Derived (researcher calculation),fuels / total (natural gas share NOT identifiable),S01-S04,B,
+Worlée-Chemie,2016,implied_fuel_ef,0.21797032047578233,t CO2e/MWh fuel,Derived (researcher calculation),Scope 1 / fuel (Hi),S01-S04,C,"Mixed-fuel average incl. heating oil, LPG, car fuels, HLMG (heavy-fuel-oil factor)"
+Worlée-Chemie,2016,scope2_location_recalc,4584.509012,t CO2,Derived (researcher calculation),electricity (MWh) x UBA grid factor (g/kWh)/1000,UBA CC 16/2026 (524 g/kWh),C,Researcher location-based estimate; company figure reflects green-power contracts
+Worlée-Chemie,2017,total_energy_check,33063.252,MWh,Derived (researcher calculation),fuel + electricity + purchased heat,S01-S04,B,"Reported total 33,063.3 MWh; difference -0.1 MWh (rounding)"
+Worlée-Chemie,2017,production_volume_derived,57501.30782608696,t,Derived (researcher calculation),total energy (kWh) / reported intensity (kWh/kg) / 1000,S01-S04,C,Back-calculated; intensity printed to 3 decimals -> approx. +/-0.1% precision. Not a published production figure.
+Worlée-Chemie,2017,electricity_share,0.27279213188103824,fraction,Derived (researcher calculation),electricity / total,S01-S04,B,
+Worlée-Chemie,2017,fuel_share,0.7119604871293362,fraction,Derived (researcher calculation),fuels / total (natural gas share NOT identifiable),S01-S04,B,
+Worlée-Chemie,2017,implied_fuel_ef,0.21512567115789652,t CO2e/MWh fuel,Derived (researcher calculation),Scope 1 / fuel (Hi),S01-S04,C,"Mixed-fuel average incl. heating oil, LPG, car fuels, HLMG (heavy-fuel-oil factor)"
+Worlée-Chemie,2017,scope2_location_recalc,4419.503549999999,t CO2,Derived (researcher calculation),electricity (MWh) x UBA grid factor (g/kWh)/1000,UBA CC 16/2026 (490 g/kWh),C,Researcher location-based estimate; company figure reflects green-power contracts
+Worlée-Chemie,2018,total_energy_check,31548.971,MWh,Derived (researcher calculation),fuel + electricity + purchased heat,S01-S04,B,"Reported total 31,548.9 MWh; difference +0.1 MWh (rounding)"
+Worlée-Chemie,2018,production_volume_derived,52147.05950413223,t,Derived (researcher calculation),total energy (kWh) / reported intensity (kWh/kg) / 1000,S01-S04,C,Back-calculated; intensity printed to 3 decimals -> approx. +/-0.1% precision. Not a published production figure.
+Worlée-Chemie,2018,electricity_share,0.29657889634498696,fraction,Derived (researcher calculation),electricity / total,S01-S04,B,
+Worlée-Chemie,2018,fuel_share,0.7033839233615575,fraction,Derived (researcher calculation),fuels / total (natural gas share NOT identifiable),S01-S04,B,
+Worlée-Chemie,2018,implied_fuel_ef,0.21418555480885776,t CO2e/MWh fuel,Derived (researcher calculation),Scope 1 / fuel (Hi),S01-S04,C,"Mixed-fuel average incl. heating oil, LPG, car fuels, HLMG (heavy-fuel-oil factor)"
+Worlée-Chemie,2018,scope2_location_recalc,4425.747007,t CO2,Derived (researcher calculation),electricity (MWh) x UBA grid factor (g/kWh)/1000,UBA CC 16/2026 (473 g/kWh),C,Researcher location-based estimate; company figure reflects green-power contracts
+Worlée-Chemie,2019,total_energy_check,30850.913,MWh,Derived (researcher calculation),fuel + electricity + purchased heat,S01-S04,B,"Reported total 30,850.8 MWh; difference +0.1 MWh (rounding)"
+Worlée-Chemie,2019,production_volume_derived,47172.6498470948,t,Derived (researcher calculation),total energy (kWh) / reported intensity (kWh/kg) / 1000,S01-S04,C,Back-calculated; intensity printed to 3 decimals -> approx. +/-0.1% precision. Not a published production figure.
+Worlée-Chemie,2019,electricity_share,0.2922709289024931,fraction,Derived (researcher calculation),electricity / total,S01-S04,B,
+Worlée-Chemie,2019,fuel_share,0.7077290710975069,fraction,Derived (researcher calculation),fuels / total (natural gas share NOT identifiable),S01-S04,B,
+Worlée-Chemie,2019,implied_fuel_ef,0.2206641284948563,t CO2e/MWh fuel,Derived (researcher calculation),Scope 1 / fuel (Hi),S01-S04,C,"Mixed-fuel average incl. heating oil, LPG, car fuels, HLMG (heavy-fuel-oil factor)"
+Worlée-Chemie,2019,scope2_location_recalc,3687.8814250000005,t CO2,Derived (researcher calculation),electricity (MWh) x UBA grid factor (g/kWh)/1000,UBA CC 16/2026 (409 g/kWh),C,Researcher location-based estimate; company figure reflects green-power contracts
+Worlée-Chemie,2020,total_energy_check,29369.178,MWh,Derived (researcher calculation),fuel + electricity + purchased heat,S01-S04,B,"Reported total 29,369.2 MWh; difference +0.0 MWh (rounding)"
+Worlée-Chemie,2020,production_volume_derived,52073.01063829788,t,Derived (researcher calculation),total energy (kWh) / reported intensity (kWh/kg) / 1000,S01-S04,C,Back-calculated; intensity printed to 3 decimals -> approx. +/-0.1% precision. Not a published production figure.
+Worlée-Chemie,2020,electricity_share,0.2965184452898205,fraction,Derived (researcher calculation),electricity / total,S01-S04,B,
+Worlée-Chemie,2020,fuel_share,0.6860452478445259,fraction,Derived (researcher calculation),fuels / total (natural gas share NOT identifiable),S01-S04,B,
+Worlée-Chemie,2020,implied_fuel_ef,0.21271965252150463,t CO2e/MWh fuel,Derived (researcher calculation),Scope 1 / fuel (Hi),S01-S04,C,"Mixed-fuel average incl. heating oil, LPG, car fuels, HLMG (heavy-fuel-oil factor)"
+Worlée-Chemie,2020,scope2_location_recalc,3178.603595,t CO2,Derived (researcher calculation),electricity (MWh) x UBA grid factor (g/kWh)/1000,UBA CC 16/2026 (365 g/kWh),C,Researcher location-based estimate; company figure reflects green-power contracts
+Worlée-Chemie,2021,total_energy_check,28264.490999999998,MWh,Derived (researcher calculation),fuel + electricity + purchased heat,S01-S04,B,"Reported total 28,264.4 MWh; difference +0.0 MWh (rounding)"
+Worlée-Chemie,2021,production_volume_derived,52634.06145251396,t,Derived (researcher calculation),total energy (kWh) / reported intensity (kWh/kg) / 1000,S01-S04,C,Back-calculated; intensity printed to 3 decimals -> approx. +/-0.1% precision. Not a published production figure.
+Worlée-Chemie,2021,electricity_share,0.2972763953187765,fraction,Derived (researcher calculation),electricity / total,S01-S04,B,
+Worlée-Chemie,2021,fuel_share,0.6377110771250047,fraction,Derived (researcher calculation),fuels / total (natural gas share NOT identifiable),S01-S04,B,
+Worlée-Chemie,2021,implied_fuel_ef,0.20699512593331582,t CO2e/MWh fuel,Derived (researcher calculation),Scope 1 / fuel (Hi),S01-S04,C,"Mixed-fuel average incl. heating oil, LPG, car fuels, HLMG (heavy-fuel-oil factor)"
+Worlée-Chemie,2021,scope2_location_recalc,3411.360596,t CO2,Derived (researcher calculation),electricity (MWh) x UBA grid factor (g/kWh)/1000,UBA CC 16/2026 (406 g/kWh),C,Researcher location-based estimate; company figure reflects green-power contracts
+Worlée-Chemie,2022,total_energy_check,25826.873,MWh,Derived (researcher calculation),fuel + electricity + purchased heat,S01-S04,B,"Reported total 25,826.7 MWh; difference +0.2 MWh (rounding)"
+Worlée-Chemie,2022,production_volume_derived,39131.625757575755,t,Derived (researcher calculation),total energy (kWh) / reported intensity (kWh/kg) / 1000,S01-S04,C,Back-calculated; intensity printed to 3 decimals -> approx. +/-0.1% precision. Not a published production figure.
+Worlée-Chemie,2022,electricity_share,0.308914517061357,fraction,Derived (researcher calculation),electricity / total,S01-S04,B,
+Worlée-Chemie,2022,fuel_share,0.645661362101405,fraction,Derived (researcher calculation),fuels / total (natural gas share NOT identifiable),S01-S04,B,
+Worlée-Chemie,2022,implied_fuel_ef,0.22991932913929453,t CO2e/MWh fuel,Derived (researcher calculation),Scope 1 / fuel (Hi),S01-S04,C,"Mixed-fuel average incl. heating oil, LPG, car fuels, HLMG (heavy-fuel-oil factor)"
+Worlée-Chemie,2022,scope2_location_recalc,3454.602168,t CO2,Derived (researcher calculation),electricity (MWh) x UBA grid factor (g/kWh)/1000,UBA CC 16/2026 (433 g/kWh),C,Researcher location-based estimate; company figure reflects green-power contracts
+Worlée-Chemie,2023,total_energy_check,24260.499,MWh,Derived (researcher calculation),fuel + electricity + purchased heat,S01-S04,B,"Reported total 24,260.6 MWh; difference -0.1 MWh (rounding)"
+Worlée-Chemie,2023,production_volume_derived,33324.86126373626,t,Derived (researcher calculation),total energy (kWh) / reported intensity (kWh/kg) / 1000,S01-S04,C,Back-calculated; intensity printed to 3 decimals -> approx. +/-0.1% precision. Not a published production figure.
+Worlée-Chemie,2023,electricity_share,0.3019643165624912,fraction,Derived (researcher calculation),electricity / total,S01-S04,B,
+Worlée-Chemie,2023,fuel_share,0.6602189839541223,fraction,Derived (researcher calculation),fuels / total (natural gas share NOT identifiable),S01-S04,B,
+Worlée-Chemie,2023,implied_fuel_ef,0.2440495061509341,t CO2e/MWh fuel,Derived (researcher calculation),Scope 1 / fuel (Hi),S01-S04,C,"Mixed-fuel average incl. heating oil, LPG, car fuels, HLMG (heavy-fuel-oil factor)"
+Worlée-Chemie,2023,scope2_location_recalc,2776.4800950000003,t CO2,Derived (researcher calculation),electricity (MWh) x UBA grid factor (g/kWh)/1000,UBA CC 16/2026 (379 g/kWh),C,Researcher location-based estimate; company figure reflects green-power contracts
+Follmann Chemie,2015,gas_share_seriesA,0.7776640151216823,fraction,Derived (researcher calculation),natural gas / total purchased energy,S05-S09,B,
+Follmann Chemie,2015,scope2_location_recalc,2566.708,t CO2,Derived (researcher calculation),purchased electricity x UBA grid factor,UBA CC 16/2026 (529 g/kWh),C,
+Follmann Chemie,2016,gas_share_seriesA,0.773696682464455,fraction,Derived (researcher calculation),natural gas / total purchased energy,S05-S09,B,
+Follmann Chemie,2016,implied_gas_ef_seriesA,0.20199081163859112,t CO2/MWh gas,Derived (researcher calculation),Scope1 gas / gas MWh,S05-S09,C,~0.20 t/MWh = Hi-based factor applied to gas quantities; DNK series implies ~0.18 (Hs basis) -> methodological break
+Follmann Chemie,2016,scope2_location_recalc,2557.12,t CO2,Derived (researcher calculation),purchased electricity x UBA grid factor,UBA CC 16/2026 (524 g/kWh),C,
+Follmann Chemie,2017,gas_share_seriesA,0.7892269068891679,fraction,Derived (researcher calculation),natural gas / total purchased energy,S05-S09,B,
+Follmann Chemie,2017,implied_gas_ef_seriesA,0.2019927959956963,t CO2/MWh gas,Derived (researcher calculation),Scope1 gas / gas MWh,S05-S09,C,~0.20 t/MWh = Hi-based factor applied to gas quantities; DNK series implies ~0.18 (Hs basis) -> methodological break
+Follmann Chemie,2017,scope2_location_recalc,2267.72,t CO2,Derived (researcher calculation),purchased electricity x UBA grid factor,UBA CC 16/2026 (490 g/kWh),C,
+Follmann Chemie,2018,gas_share_seriesA,0.8064516129032258,fraction,Derived (researcher calculation),natural gas / total purchased energy,S05-S09,B,
+Follmann Chemie,2018,implied_gas_ef_seriesA,0.19795555555555555,t CO2/MWh gas,Derived (researcher calculation),Scope1 gas / gas MWh,S05-S09,C,~0.20 t/MWh = Hi-based factor applied to gas quantities; DNK series implies ~0.18 (Hs basis) -> methodological break
+Follmann Chemie,2018,scope2_location_recalc,2175.8,t CO2,Derived (researcher calculation),purchased electricity x UBA grid factor,UBA CC 16/2026 (473 g/kWh),C,
+Follmann Chemie,2018,production_volume_derived,58225.8064516129,t,Derived (researcher calculation),reported CO2 total / reported t CO2 per t product,S06-S09,C,"Back-calculated, KPI printed to 3 decimals (+/-0.4%); differs from group '>60,000 t' (other boundary)"
+Follmann Chemie,2019,gas_share_seriesA,0.7685884691848907,fraction,Derived (researcher calculation),natural gas / total purchased energy,S05-S09,B,
+Follmann Chemie,2019,implied_gas_ef_seriesA,0.2033109156751164,t CO2/MWh gas,Derived (researcher calculation),Scope1 gas / gas MWh,S05-S09,C,~0.20 t/MWh = Hi-based factor applied to gas quantities; DNK series implies ~0.18 (Hs basis) -> methodological break
+Follmann Chemie,2019,scope2_location_recalc,2307.169,t CO2,Derived (researcher calculation),purchased electricity x UBA grid factor,UBA CC 16/2026 (409 g/kWh),C,
+Follmann Chemie,2019,production_volume_derived,56484.375,t,Derived (researcher calculation),reported CO2 total / reported t CO2 per t product,S06-S09,C,"Back-calculated, KPI printed to 3 decimals (+/-0.4%); differs from group '>60,000 t' (other boundary)"
+Follmann Chemie,2020,gas_share_seriesA,0.7334343958192046,fraction,Derived (researcher calculation),natural gas / total purchased energy,S05-S09,B,
+Follmann Chemie,2020,implied_gas_ef_seriesA,0.20239325537122654,t CO2/MWh gas,Derived (researcher calculation),Scope1 gas / gas MWh,S05-S09,C,~0.20 t/MWh = Hi-based factor applied to gas quantities; DNK series implies ~0.18 (Hs basis) -> methodological break
+Follmann Chemie,2020,scope2_location_recalc,2202.775,t CO2,Derived (researcher calculation),purchased electricity x UBA grid factor,UBA CC 16/2026 (365 g/kWh),C,
+Follmann Chemie,2020,production_volume_derived,54000.0,t,Derived (researcher calculation),reported CO2 total / reported t CO2 per t product,S06-S09,C,"Back-calculated, KPI printed to 3 decimals (+/-0.4%); differs from group '>60,000 t' (other boundary)"
+Follmann Chemie,2021,gas_share_seriesA,0.7662965738028744,fraction,Derived (researcher calculation),natural gas / total purchased energy,S05-S09,B,
+Follmann Chemie,2021,implied_gas_ef_seriesA,0.2036,t CO2/MWh gas,Derived (researcher calculation),Scope1 gas / gas MWh,S05-S09,C,~0.20 t/MWh = Hi-based factor applied to gas quantities; DNK series implies ~0.18 (Hs basis) -> methodological break
+Follmann Chemie,2021,scope2_location_recalc,2472.134,t CO2,Derived (researcher calculation),purchased electricity x UBA grid factor,UBA CC 16/2026 (406 g/kWh),C,
+Follmann Chemie,2021,production_volume_derived,55472.44094488189,t,Derived (researcher calculation),reported CO2 total / reported t CO2 per t product,S06-S09,C,"Back-calculated, KPI printed to 3 decimals (+/-0.4%); differs from group '>60,000 t' (other boundary)"
+Follmann Chemie,2022,gas_share_seriesA,0.784909868054265,fraction,Derived (researcher calculation),natural gas / total purchased energy,S05-S09,B,
+Follmann Chemie,2022,implied_gas_ef_seriesA,0.2020077658869211,t CO2/MWh gas,Derived (researcher calculation),Scope1 gas / gas MWh,S05-S09,C,~0.20 t/MWh = Hi-based factor applied to gas quantities; DNK series implies ~0.18 (Hs basis) -> methodological break
+Follmann Chemie,2022,scope2_location_recalc,2217.826,t CO2,Derived (researcher calculation),purchased electricity x UBA grid factor,UBA CC 16/2026 (433 g/kWh),C,
+Follmann Chemie,2022,production_volume_derived,56037.9746835443,t,Derived (researcher calculation),reported CO2 total / reported t CO2 per t product,S06-S09,C,"Back-calculated, KPI printed to 3 decimals (+/-0.4%); differs from group '>60,000 t' (other boundary)"
+Follmann Chemie,2021,implied_gas_ef_DNK,0.18258948298718516,t CO2e/MWh gas (Hs),Derived (researcher calculation),Scope1 gas / gas MWh (Brennwert),S10-S11,C,x Hs/Hi 1.11 = 0.203 t/MWh(Hi)
+Follmann Chemie,2021,total_energy_check_DNK,32453.0,MWh,Derived (researcher calculation),purchased el + PV - fed-in + gas + oil + LPG + vehicles (CHP electricity excluded),S10-S11,B,"Reported 32,452; diff +1 MWh (EV charging partly inside purchased electricity, per S11 footnote)"
+Follmann Chemie,2021,chp_electrical_efficiency_Hs,0.3078121955971167,fraction,Derived (researcher calculation),CHP electricity / CHP gas input (Hs),S10-S11,C,Electrical efficiency only; thermal output not published
+Follmann Chemie,2021,selfgen_share_electricity,0.3435708878555207,fraction,Derived (researcher calculation),(CHP + PV) / total electricity use,S10-S11,B,
+Follmann Chemie,2022,implied_gas_ef_DNK,0.18468036091380302,t CO2e/MWh gas (Hs),Derived (researcher calculation),Scope1 gas / gas MWh (Brennwert),S10-S11,C,x Hs/Hi 1.11 = 0.205 t/MWh(Hi)
+Follmann Chemie,2022,total_energy_check_DNK,29819.0,MWh,Derived (researcher calculation),purchased el + PV - fed-in + gas + oil + LPG + vehicles (CHP electricity excluded),S10-S11,B,"Reported 29,814; diff +5 MWh (EV charging partly inside purchased electricity, per S11 footnote)"
+Follmann Chemie,2022,chp_electrical_efficiency_Hs,0.3110949303722581,fraction,Derived (researcher calculation),CHP electricity / CHP gas input (Hs),S10-S11,C,Electrical efficiency only; thermal output not published
+Follmann Chemie,2022,selfgen_share_electricity,0.4034164034164034,fraction,Derived (researcher calculation),(CHP + PV) / total electricity use,S10-S11,B,
+Follmann Chemie,2023,implied_gas_ef_DNK,0.18123803446075304,t CO2e/MWh gas (Hs),Derived (researcher calculation),Scope1 gas / gas MWh (Brennwert),S10-S11,C,x Hs/Hi 1.11 = 0.201 t/MWh(Hi)
+Follmann Chemie,2023,total_energy_check_DNK,27965.0,MWh,Derived (researcher calculation),purchased el + PV - fed-in + gas + oil + LPG + vehicles (CHP electricity excluded),S10-S11,B,"Reported 27,940; diff +25 MWh (EV charging partly inside purchased electricity, per S11 footnote)"
+Follmann Chemie,2023,chp_electrical_efficiency_Hs,0.31277056277056275,fraction,Derived (researcher calculation),CHP electricity / CHP gas input (Hs),S10-S11,C,Electrical efficiency only; thermal output not published
+Follmann Chemie,2023,selfgen_share_electricity,0.40296859666339546,fraction,Derived (researcher calculation),(CHP + PV) / total electricity use,S10-S11,B,
+Follmann Chemie,2024,implied_gas_ef_DNK,0.18196826073064223,t CO2e/MWh gas (Hs),Derived (researcher calculation),Scope1 gas / gas MWh (Brennwert),S10-S11,C,x Hs/Hi 1.11 = 0.202 t/MWh(Hi)
+Follmann Chemie,2024,total_energy_check_DNK,28569.0,MWh,Derived (researcher calculation),purchased el + PV - fed-in + gas + oil + LPG + vehicles (CHP electricity excluded),S10-S11,B,"Reported 28,549; diff +20 MWh (EV charging partly inside purchased electricity, per S11 footnote)"
+Follmann Chemie,2024,chp_electrical_efficiency_Hs,0.30927835051546393,fraction,Derived (researcher calculation),CHP electricity / CHP gas input (Hs),S10-S11,C,Electrical efficiency only; thermal output not published
+Follmann Chemie,2024,selfgen_share_electricity,0.37949322333529756,fraction,Derived (researcher calculation),(CHP + PV) / total electricity use,S10-S11,B,
+Follmann Chemie,2025,implied_gas_ef_DNK,0.18208799791720906,t CO2e/MWh gas (Hs),Derived (researcher calculation),Scope1 gas / gas MWh (Brennwert),S10-S11,C,x Hs/Hi 1.11 = 0.202 t/MWh(Hi)
+Follmann Chemie,2025,total_energy_check_DNK,28590.0,MWh,Derived (researcher calculation),purchased el + PV - fed-in + gas + oil + LPG + vehicles (CHP electricity excluded),S10-S11,B,"Reported 28,555; diff +35 MWh (EV charging partly inside purchased electricity, per S11 footnote)"
+Follmann Chemie,2025,chp_electrical_efficiency_Hs,0.3103517186250999,fraction,Derived (researcher calculation),CHP electricity / CHP gas input (Hs),S10-S11,C,Electrical efficiency only; thermal output not published
+Follmann Chemie,2025,selfgen_share_electricity,0.37340450220468785,fraction,Derived (researcher calculation),(CHP + PV) / total electricity use,S10-S11,B,
+Dr. Weigert,2022,diesel_energy,1739.4666666666667,MWh,Derived (researcher calculation),company-stated diesel GJ / 3.6,S14/S15,B,
+Dr. Weigert,2022,total_energy_incl_diesel,6685.506666666666,MWh,Derived (researcher calculation),electricity + gas + diesel,S14/S15,C,Company 'total' excludes diesel; this harmonised total includes it
+Dr. Weigert,2022,implied_gas_ef,0.19463289852079,t CO2e/MWh,Derived (researcher calculation),Scope1 heating / gas,S14,C,Only 2022 breakdown published
+Dr. Weigert,2023,diesel_energy,1748.95,MWh,Derived (researcher calculation),company-stated diesel GJ / 3.6,S14/S15,B,
+Dr. Weigert,2023,total_energy_incl_diesel,6055.099999999999,MWh,Derived (researcher calculation),electricity + gas + diesel,S14/S15,C,Company 'total' excludes diesel; this harmonised total includes it
+Dr. Weigert,2023,implied_gas_ef,,t CO2e/MWh,Derived (researcher calculation),Scope1 heating / gas,S14,C,Only 2022 breakdown published
+Dr. Weigert,2022,production_volume_derived,28556.984126984127,t,Derived (researcher calculation),electricity 2022 / stated 0.063 MWh per t,S14 + S16 p.7,C,Back-calculated from a rounded KPI (0.063) -> +/-0.8%; indicative only
+Dr. Weigert,2022,turnover_derived,104.20306569343064,EUR million,Derived (researcher calculation),Scope1-3 total / 274 kg per TEUR,S14 + S16 p.7,C,Indicative only; derived from a rounded KPI
+KAPP-Chemie,2024,gas_share,0.4750542299349241,fraction,Derived (researcher calculation),natural gas / total energy,S18,B,
+KAPP-Chemie,2024,renewable_share,0.38611713665943603,fraction,Derived (researcher calculation),(renewable electricity + wood pellets)/total,S18,B,
+KAPP-Chemie,2024,implied_gas_lpg_ef,,,Derived (researcher calculation),not computable (Scope 1 not split by fuel),S18,C,

@@ -1,0 +1,16 @@
+,value
+gas_2024_MWh,764.0
+gas_2025_MWh,678.0
+delta_gas_MWh,-86.0
+elec_2024_MWh,334.0
+elec_2025_MWh,351.0
+delta_elec_MWh,17.0
+implied_heat_delivered_per_MWh_el_apparent,4.552941176470589
+delta_CO2_gas_t,-17.286
+delta_CO2_elec_location_t,5.848
+delta_CO2_elec_market_t,0.0
+net_delta_CO2_location_t,-11.438000000000002
+net_delta_CO2_market_t,-17.286
+reported_delta_scope1_t,-53.0
+energy_cost_change_EUR,-3955.5099999999998
+caveat,"Year-on-year difference; not weather- or production-corrected; heat-pump size, COP and investment not published; 'apparent' ratio is NOT a COP"

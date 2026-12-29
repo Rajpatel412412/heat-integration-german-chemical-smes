@@ -1,0 +1,13 @@
+result,value,unit,status
+dTmin,10.0,K,Scenario assumption
+Total hot-stream duty (heat available),1391.0,kW,Calculated
+Total cold-stream duty (heat required),1187.0,kW,Calculated
+Baseline hot utility (no heat recovery assumed),1187.0,kW,Scenario baseline
+Baseline cold utility (no heat recovery assumed),1391.0,kW,Scenario baseline
+"Minimum hot utility Qh,min",148.0,kW,Calculated (PTA)
+"Minimum cold utility Qc,min",352.0,kW,Calculated (PTA)
+Maximum heat recovery,1039.0,kW,Calculated (PTA)
+Hot-utility saving vs baseline,0.8753159224936815,fraction,Calculated
+"Pinch temperature, hot side",190.0,°C,Calculated (PTA)
+"Pinch temperature, cold side",180.0,°C,Calculated (PTA)
+Energy balance check (Qc - Qh) - (hot - cold),0.0,kW,Must be 0

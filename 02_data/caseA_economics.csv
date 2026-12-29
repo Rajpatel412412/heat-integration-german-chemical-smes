@@ -1,0 +1,15 @@
+case,metric,value
+Case A - illustrative plant,HX_area_m2,48.7999078812921
+Case A - illustrative plant,recovered_kW,831.2
+Case A - illustrative plant,heat_recovered_MWh,4987.2
+Case A - illustrative plant,fuel_saved_MWh_Hi,5541.333333333333
+Case A - illustrative plant,aux_electricity_MWh,49.872
+Case A - illustrative plant,CO2_reduction_t,1096.203184
+Case A - illustrative plant,gross_energy_cost_saving_EUR,340938.12496
+Case A - illustrative plant,CAPEX_installed_EUR,390799.6545548454
+Case A - illustrative plant,CAPEX_EUR,508039.55092129903
+Case A - illustrative plant,OandM_EUR,15241.18652763897
+Case A - illustrative plant,net_annual_saving_EUR,325696.938432361
+Case A - illustrative plant,simple_payback_years,1.5598536276287596
+Case A - illustrative plant,annualised_CAPEX_EUR,59354.02954363532
+Case A - illustrative plant,embedded_CO2_cost_in_gas_saving_EUR,61259.44

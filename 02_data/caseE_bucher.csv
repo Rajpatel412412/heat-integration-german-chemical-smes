@@ -1,0 +1,3 @@
+option,heat_or_gas_saved_MWh,CO2_reduction_t,annual_saving_EUR,CAPEX_EUR,simple_payback_years,status,note
+"(i) Flue-gas economiser on 'Heizung 11' exhaust (168 °C, 930 kW, 381 MWh/a)",338.68711111111116,67.00010038133335,6070.347979120004,580320.0,95.59913237200067,Quantities reported (PfA); utilisation & costs SCENARIO,"Only approx. 410 full-load hours -> per-kW CAPEX unattractive. Break-even CAPEX for 3-year payback = EUR 70,440 (before O&M); a compact economiser priced per boiler would differ"
+(ii) Reported new plant: approx. 420 MWh/a natural-gas saving (S35 p.9),420.0,84.42,29861.999999999996,,,Saving reported (company estimate); price SCENARIO,"Break-even CAPEX for 3-year payback = EUR 89,586; for 5 years = EUR 149,310"

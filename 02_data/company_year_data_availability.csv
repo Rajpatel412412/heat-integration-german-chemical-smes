@@ -1,0 +1,85 @@
+company,year,energy_status,scope1_status,scope2_status,production_status,period_type,notes
+Oemeta Chemische Werke,2015,N,N,N,N,calendar,
+Oemeta Chemische Werke,2016,N,N,N,N,calendar,
+Oemeta Chemische Werke,2017,N,N,N,N,calendar,
+Oemeta Chemische Werke,2018,N,N,N,N,calendar,
+Oemeta Chemische Werke,2019,N,V,V,N,calendar,GHG base year only (Scope 1/2); no energy
+Oemeta Chemische Werke,2020,N,N,N,N,calendar,
+Oemeta Chemische Werke,2021,N,N,N,N,calendar,Electricity (376 MWh) and heat (817 MWh) only; total energy and GHG not disclosed
+Oemeta Chemische Werke,2022,V,N,N,N,calendar,
+Oemeta Chemische Werke,2023,V,C,V,N,calendar,Scope 1: DNK 2023 343.5 t vs VSME 2025 338 t
+Oemeta Chemische Werke,2024,V,C,C,N,calendar,Scope 1 310 vs 348 t; Scope 2 42.1 vs 7 t (DNK 2024 vs VSME 2025)
+Oemeta Chemische Werke,2025,V,V,V,N,calendar,
+Oemeta Chemische Werke,2026,N,N,N,N,calendar,
+Karl Bucher,2015,N,N,N,N,calendar,
+Karl Bucher,2016,N,N,N,N,calendar,
+Karl Bucher,2017,N,N,N,N,calendar,
+Karl Bucher,2018,N,N,N,N,calendar,
+Karl Bucher,2019,E,E,E,N,calendar,
+Karl Bucher,2020,E,E,E,N,calendar,
+Karl Bucher,2021,E,E,E,V,calendar,"Energy/GHG read from bar chart (E); production 'rund 2,800 t'"
+Karl Bucher,2022,N,N,N,N,calendar,
+Karl Bucher,2023,N,N,N,N,calendar,
+Karl Bucher,2024,N,N,N,N,calendar,
+Karl Bucher,2025,N,N,N,N,calendar,
+Karl Bucher,2026,N,N,N,N,calendar,
+KAPP-Chemie,2015,N,N,N,N,calendar,
+KAPP-Chemie,2016,N,N,N,N,calendar,
+KAPP-Chemie,2017,N,N,N,N,calendar,
+KAPP-Chemie,2018,N,N,N,N,calendar,
+KAPP-Chemie,2019,N,N,N,N,calendar,
+KAPP-Chemie,2020,G,N,N,N,financial (Mar-Feb),STOCKMEIER group energy FY2020/21 only - never allocated to KAPP
+KAPP-Chemie,2021,G,N,N,N,financial (Mar-Feb),STOCKMEIER group energy FY2021/22 only - never allocated to KAPP
+KAPP-Chemie,2022,G,N,N,N,financial (Mar-Feb),STOCKMEIER group energy FY2022/23 only - never allocated to KAPP
+KAPP-Chemie,2023,N,N,N,N,calendar,
+KAPP-Chemie,2024,V,V,V,V,financial (Mar-Feb),"Financial year 1 Mar 2024 - 28 Feb 2025 (entity-level); KAPP FY2024/25: tonnage handled (trading + production), not pure production"
+KAPP-Chemie,2025,N,N,N,N,calendar,
+KAPP-Chemie,2026,N,N,N,N,calendar,
+Follmann Chemie,2015,V,N,N,N,calendar,
+Follmann Chemie,2016,V,D,V,N,calendar,
+Follmann Chemie,2017,V,D,V,V,calendar,
+Follmann Chemie,2018,V,D,V,D,calendar,
+Follmann Chemie,2019,V,D,V,D,calendar,
+Follmann Chemie,2020,V,D,V,V,calendar,
+Follmann Chemie,2021,V,V,V,D,calendar,
+Follmann Chemie,2022,V,V,V,V,calendar,CO2/t KPI restated 0.079 -> 0.072 (DNK 2023); production volume itself unaffected
+Follmann Chemie,2023,V,V,V,D,calendar,
+Follmann Chemie,2024,V,V,V,N,calendar,
+Follmann Chemie,2025,V,V,V,N,calendar,
+Follmann Chemie,2026,N,N,N,N,calendar,
+Worlée-Chemie,2015,V,V,V,D,calendar,From 2013-2015 report; method differs from 2016+ GRI series (no company-car fuels; Scope 2 near zero due to hydro power)
+Worlée-Chemie,2016,V,V,V,D,calendar,
+Worlée-Chemie,2017,V,V,V,D,calendar,
+Worlée-Chemie,2018,V,V,V,D,calendar,
+Worlée-Chemie,2019,V,V,V,D,calendar,
+Worlée-Chemie,2020,V,V,V,D,calendar,
+Worlée-Chemie,2021,V,V,V,D,calendar,
+Worlée-Chemie,2022,V,V,V,D,calendar,
+Worlée-Chemie,2023,V,V,V,D,calendar,
+Worlée-Chemie,2024,N,N,N,N,calendar,
+Worlée-Chemie,2025,N,N,N,N,calendar,
+Worlée-Chemie,2026,N,N,N,N,calendar,
+Dr. Weigert,2015,N,N,N,N,calendar,
+Dr. Weigert,2016,N,N,N,N,calendar,
+Dr. Weigert,2017,N,N,N,N,calendar,
+Dr. Weigert,2018,N,N,N,N,calendar,
+Dr. Weigert,2019,N,N,N,N,calendar,
+Dr. Weigert,2020,N,N,N,N,calendar,
+Dr. Weigert,2021,N,N,N,N,calendar,
+Dr. Weigert,2022,V,V,V,D,calendar,
+Dr. Weigert,2023,V,V,V,D,calendar,
+Dr. Weigert,2024,N,N,N,N,calendar,"Only CCF totals (Germany 37,971 t; group 41,373 t) - no Scope split, no energy"
+Dr. Weigert,2025,V,G,G,D,calendar,Energy = Hamburg site; Scope 1/2 = consolidated group (boundary mismatch)
+Dr. Weigert,2026,N,N,N,N,calendar,
+Pulcra Chemicals,2015,N,N,N,N,calendar,
+Pulcra Chemicals,2016,N,N,N,N,calendar,
+Pulcra Chemicals,2017,N,N,N,N,calendar,
+Pulcra Chemicals,2018,N,N,N,N,calendar,
+Pulcra Chemicals,2019,N,N,N,N,calendar,
+Pulcra Chemicals,2020,V,V,V,V,calendar,
+Pulcra Chemicals,2021,V,V,V,V,calendar,
+Pulcra Chemicals,2022,V,V,V,V,calendar,"17,743 MWh verified (S49); the 17,311 MWh figure cited in the research brief was not located in any official document"
+Pulcra Chemicals,2023,N,N,N,N,calendar,"No 2023 report located (official site, media library, Wayback, DNK)"
+Pulcra Chemicals,2024,V,V,V,N,calendar,
+Pulcra Chemicals,2025,V,V,V,N,calendar,
+Pulcra Chemicals,2026,N,N,N,N,calendar,Only BfEE waste-heat register entry (no annual energy)

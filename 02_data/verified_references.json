@@ -1,0 +1,945 @@
+{
+ "linnhoff1983": {
+  "query": "Linnhoff Hindmarsh 1983 The pinch design method for heat exchanger networks Chemical Engineering Science",
+  "hits": [
+   {
+    "title": "The pinch design method for heat exchanger networks",
+    "authors": "Linnhoff, B.; Hindmarsh, E.",
+    "container": "Chemical Engineering Science",
+    "year": 1983,
+    "volume": "38",
+    "issue": "5",
+    "pages": "745-763",
+    "doi": "10.1016/0009-2509(83)80185-7",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Minimum utility usage in heat exchanger network synthesis A transportation problem",
+    "authors": "Cerda, Jaime; Westerberg, Arthur W.; Mason, David; Linnhoff, Bodo",
+    "container": "Chemical Engineering Science",
+    "year": 1983,
+    "volume": "38",
+    "issue": "3",
+    "pages": "373-387",
+    "doi": "10.1016/0009-2509(83)80156-0",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "An improved design method for retrofitting industrial heat exchanger networks based on Pinch Analysis",
+    "authors": "Li, Bao-Hong; Chota Castillo, Yan Edy; Chang, Chuei-Tin",
+    "container": "Chemical Engineering Research and Design",
+    "year": 2019,
+    "volume": "148",
+    "issue": null,
+    "pages": "260-270",
+    "doi": "10.1016/j.cherd.2019.06.008",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   }
+  ]
+ },
+ "klemes2018": {
+  "query": "Klemes Varbanov Walmsley Jia 2018 New directions in the implementation of Pinch Methodology",
+  "hits": [
+   {
+    "title": "New directions in the implementation of Pinch Methodology (PM)",
+    "authors": "Klemeš, Jiří Jaromír; Varbanov, Petar Sabev; Walmsley, Timothy G.; Jia, Xuexiu",
+    "container": "Renewable and Sustainable Energy Reviews",
+    "year": 2018,
+    "volume": "98",
+    "issue": null,
+    "pages": "439-468",
+    "doi": "10.1016/j.rser.2018.09.030",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Overview of the Methodology Developments in Water-Energy Nexus Studies",
+    "authors": "Jia, Xuexiu; Klemes, Jiri Jaromir; Varbanov, Petar Sabev; Alwi, Sharifah Rafidah Wan",
+    "container": "2021 6th International Conference on Smart and Sustainable Technologies (SpliTech)",
+    "year": 2021,
+    "volume": null,
+    "issue": null,
+    "pages": "1-5",
+    "doi": "10.23919/splitech52315.2021.9566374",
+    "type": "proceedings-article",
+    "publisher": "IEEE"
+   },
+   {
+    "title": "New developments in sustainable waste-to-energy systems",
+    "authors": "Moustakas, Konstantinos; Loizidou, Maria; Klemes, Jiri; Varbanov, Petar; Hao, Jian Li",
+    "container": "Energy",
+    "year": 2023,
+    "volume": "284",
+    "issue": null,
+    "pages": "129270",
+    "doi": "10.1016/j.energy.2023.129270",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   }
+  ]
+ },
+ "klemes2013": {
+  "query": "Klemes Kravanja 2013 Forty years of Heat Integration Pinch Analysis Mathematical Programming",
+  "hits": [
+   {
+    "title": "Forty years of Heat Integration: Pinch Analysis (PA) and Mathematical Programming (MP)",
+    "authors": "Klemeš, Jiří Jaromír; Kravanja, Zdravko",
+    "container": "Current Opinion in Chemical Engineering",
+    "year": 2013,
+    "volume": "2",
+    "issue": "4",
+    "pages": "461-474",
+    "doi": "10.1016/j.coche.2013.10.003",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Fifty years of Heat Integration",
+    "authors": "Bogataj, Miloš; Klemeš, Jiří Jaromír; Kravanja, Zdravko",
+    "container": "Handbook of Process Integration (PI)",
+    "year": 2023,
+    "volume": null,
+    "issue": null,
+    "pages": "73-99",
+    "doi": "10.1016/b978-0-12-823850-9.00020-7",
+    "type": "book-chapter",
+    "publisher": "Elsevier"
+   },
+   {
+    "title": "Mathematical Programming Approach to Total Site Heat Integration",
+    "authors": "Nemet, Andreja; Klemeš, Jiří Jaromír; Kravanja, Zdravko",
+    "container": "Computer Aided Chemical Engineering",
+    "year": 2014,
+    "volume": null,
+    "issue": null,
+    "pages": "1795-1800",
+    "doi": "10.1016/b978-0-444-63455-9.50134-3",
+    "type": "book-chapter",
+    "publisher": "Elsevier"
+   }
+  ]
+ },
+ "agrawal2023": {
+  "query": "Agrawal 2023 heat integration energy efficiency pinch",
+  "hits": [
+   {
+    "title": "Pinch Analysis and Process Heat Integration",
+    "authors": "Rossiter, Alan P.",
+    "container": "Energy Management and Efficiency for the Process Industries",
+    "year": 2015,
+    "volume": null,
+    "issue": null,
+    "pages": "326-348",
+    "doi": "10.1002/9781119033226.ch26",
+    "type": "other",
+    "publisher": "Wiley"
+   },
+   {
+    "title": "Heat pump integration in non-continuous industrial processes by Dynamic Pinch Analysis Targeting",
+    "authors": "Walden, Jasper V.M.; Wellig, Beat; Stathopoulos, Panagiotis",
+    "container": "Applied Energy",
+    "year": 2023,
+    "volume": "352",
+    "issue": null,
+    "pages": "121933",
+    "doi": "10.1016/j.apenergy.2023.121933",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Energy Integration of Continuous Processes: From Pinch Analysis to Hybrid Exergy/Pinch Analysis",
+    "authors": "Zoughaib, Assaad",
+    "container": "From Pinch Methodology to Energy Integration of Flexible Systems",
+    "year": 2017,
+    "volume": null,
+    "issue": null,
+    "pages": "1-53",
+    "doi": "10.1016/b978-1-78548-194-9.50001-6",
+    "type": "book-chapter",
+    "publisher": "Elsevier"
+   }
+  ]
+ },
+ "kemp_deakin1989": {
+  "query": "Kemp Deakin 1989 The cascade analysis for energy and process integration of batch processes",
+  "hits": [
+   {
+    "title": "Batch and time-dependent processes",
+    "authors": "Kemp, Ian C",
+    "container": "Pinch Analysis and Process Integration",
+    "year": 2007,
+    "volume": null,
+    "issue": null,
+    "pages": "257-287",
+    "doi": "10.1016/b978-075068260-2.50012-2",
+    "type": "book-chapter",
+    "publisher": "Elsevier"
+   },
+   {
+    "title": "Batch and time-dependent processes",
+    "authors": "Kemp, Ian C.; Shiun Lim, Jeng",
+    "container": "Pinch Analysis for Energy and Carbon Footprint Reduction",
+    "year": 2020,
+    "volume": null,
+    "issue": null,
+    "pages": "317-349",
+    "doi": "10.1016/b978-0-08-102536-9.00008-4",
+    "type": "book-chapter",
+    "publisher": "Elsevier"
+   },
+   {
+    "title": "Introduction to Batch Chemical Processes",
+    "authors": "Majozi, Thokozani",
+    "container": "Batch Chemical Process Integration",
+    "year": 2009,
+    "volume": null,
+    "issue": null,
+    "pages": "1-11",
+    "doi": "10.1007/978-90-481-2588-3_1",
+    "type": "book-chapter",
+    "publisher": "Springer Netherlands"
+   }
+  ]
+ },
+ "papapetrou2018": {
+  "query": "Papapetrou 2018 Industrial waste heat Estimation of the technically available resource in the EU per industrial sector temperature level",
+  "hits": [
+   {
+    "title": "Industrial waste heat: Estimation of the technically available resource in the EU per industrial sector, temperature level and country",
+    "authors": "Papapetrou, Michael; Kosmadakis, George; Cipollina, Andrea; La Commare, Umberto; Micale, Giorgio",
+    "container": "Applied Thermal Engineering",
+    "year": 2018,
+    "volume": "138",
+    "issue": null,
+    "pages": "207-216",
+    "doi": "10.1016/j.applthermaleng.2018.04.043",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Commercial, Industrial, and Institutional Discount Rate Estimation for Efficiency Standards Analysis: Sector-Level Data 1998 – 2018",
+    "authors": "Fujita, Kimberly",
+    "container": "",
+    "year": 2020,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.2172/1591858",
+    "type": "report",
+    "publisher": "Office of Scientific and Technical Information (OSTI)"
+   },
+   {
+    "title": "Development of High Temperature Heat Pumps for Industrial Waste Heat Recovery",
+    "authors": ", ; Mateu Royo, Carlos",
+    "container": "",
+    "year": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.6035/14107.2021.744033",
+    "type": "dissertation",
+    "publisher": "Universitat Jaume I"
+   }
+  ]
+ },
+ "forman2016": {
+  "query": "Forman Muritala Pardemann Meyer 2016 Estimating the global waste heat potential",
+  "hits": [
+   {
+    "title": "Estimating the global waste heat potential",
+    "authors": "Forman, Clemens; Muritala, Ibrahim Kolawole; Pardemann, Robert; Meyer, Bernd",
+    "container": "Renewable and Sustainable Energy Reviews",
+    "year": 2016,
+    "volume": "57",
+    "issue": null,
+    "pages": "1568-1579",
+    "doi": "10.1016/j.rser.2015.12.192",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Estimating the potential of industrial (high-temperature) heat pumps for exploiting waste heat in EU industries",
+    "authors": "Kosmadakis, George",
+    "container": "Applied Thermal Engineering",
+    "year": 2019,
+    "volume": "156",
+    "issue": null,
+    "pages": "287-298",
+    "doi": "10.1016/j.applthermaleng.2019.04.082",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Pre‐Combustion Carbon Capture",
+    "authors": "Pardemann, Robert; Meyer, Bernd",
+    "container": "Handbook of Clean Energy Systems",
+    "year": 2015,
+    "volume": null,
+    "issue": null,
+    "pages": "1-28",
+    "doi": "10.1002/9781118991978.hces061",
+    "type": "other",
+    "publisher": "Wiley"
+   }
+  ]
+ },
+ "brueckner2015": {
+  "query": "Brueckner Liu Miro Radspieler Cabeza Lavemann 2015 Industrial waste heat recovery technologies economic analysis heat transformation",
+  "hits": [
+   {
+    "title": "Industrial waste heat recovery technologies: An economic analysis of heat transformation technologies",
+    "authors": "Brückner, Sarah; Liu, Selina; Miró, Laia; Radspieler, Michael; Cabeza, Luisa F.; Lävemann, Eberhard",
+    "container": "Applied Energy",
+    "year": 2015,
+    "volume": "151",
+    "issue": null,
+    "pages": "157-167",
+    "doi": "10.1016/j.apenergy.2015.01.147",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "",
+    "authors": "",
+    "container": "",
+    "year": 2015,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.3030/697982",
+    "type": "grant",
+    "publisher": "Publications Office of the European Union"
+   },
+   {
+    "title": "Heat Exchangers for Waste Heat Recovery",
+    "authors": "",
+    "container": "Waste Heat Recovery",
+    "year": 2022,
+    "volume": null,
+    "issue": null,
+    "pages": "117-166",
+    "doi": "10.1142/9789811248405_0004",
+    "type": "book-chapter",
+    "publisher": "WORLD SCIENTIFIC"
+   }
+  ]
+ },
+ "trianni2013": {
+  "query": "Trianni Cagno Worrell 2013 Innovation and adoption of energy efficient technologies an exploratory analysis of Italian primary metal manufacturing SMEs",
+  "hits": [
+   {
+    "title": "Innovation and adoption of energy efficient technologies: An exploratory analysis of Italian primary metal manufacturing SMEs",
+    "authors": "Trianni, Andrea; Cagno, Enrico; Worrell, Ernst",
+    "container": "Energy Policy",
+    "year": 2013,
+    "volume": "61",
+    "issue": null,
+    "pages": "430-440",
+    "doi": "10.1016/j.enpol.2013.06.034",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Empirical investigation of energy efficiency barriers in Italian manufacturing SMEs",
+    "authors": "Trianni, Andrea; Cagno, Enrico; Worrell, Ernst; Pugliese, Giacomo",
+    "container": "Energy",
+    "year": 2013,
+    "volume": "49",
+    "issue": null,
+    "pages": "444-458",
+    "doi": "10.1016/j.energy.2012.10.012",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Diffusion of Motor Systems Energy Efficiency Measures: An Empirical Study Within Italian Manufacturing SMEs",
+    "authors": "Trianni, Andrea; Cagno, Enrico",
+    "container": "Energy Procedia",
+    "year": 2015,
+    "volume": "75",
+    "issue": null,
+    "pages": "2569-2574",
+    "doi": "10.1016/j.egypro.2015.07.302",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   }
+  ]
+ },
+ "fleiter2012": {
+  "query": "Fleiter Schleich Ravivanpong 2012 Adoption of energy-efficiency measures in SMEs empirical analysis based on energy audit data Germany",
+  "hits": [
+   {
+    "title": "Adoption of energy-efficiency measures in SMEs—An empirical analysis based on energy audit data from Germany",
+    "authors": "Fleiter, Tobias; Schleich, Joachim; Ravivanpong, Ployplearn",
+    "container": "Energy Policy",
+    "year": 2012,
+    "volume": "51",
+    "issue": null,
+    "pages": "863-875",
+    "doi": "10.1016/j.enpol.2012.09.041",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Adoption of low-cost energy efficiency measures in the tertiary sector—An empirical analysis based on energy survey data",
+    "authors": "Schlomann, Barbara; Schleich, Joachim",
+    "container": "Renewable and Sustainable Energy Reviews",
+    "year": 2015,
+    "volume": "43",
+    "issue": null,
+    "pages": "1127-1133",
+    "doi": "10.1016/j.rser.2014.11.089",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "The German energy audit program for firms—a cost-effective way to improve energy efficiency?",
+    "authors": "Fleiter, Tobias; Gruber, Edelgard; Eichhammer, Wolfgang; Worrell, Ernst",
+    "container": "Energy Efficiency",
+    "year": 2012,
+    "volume": "5",
+    "issue": "4",
+    "pages": "447-469",
+    "doi": "10.1007/s12053-012-9157-7",
+    "type": "journal-article",
+    "publisher": "Springer Science and Business Media LLC"
+   }
+  ]
+ },
+ "thollander2009": {
+  "query": "Thollander Ottosson 2010 Energy management practices in Swedish energy-intensive industries",
+  "hits": [
+   {
+    "title": "Energy management practices in Swedish energy-intensive industries",
+    "authors": "Thollander, Patrik; Ottosson, Mikael",
+    "container": "Journal of Cleaner Production",
+    "year": 2010,
+    "volume": "18",
+    "issue": "12",
+    "pages": "1125-1133",
+    "doi": "10.1016/j.jclepro.2010.04.011",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Quantifying the extended energy efficiency gap-evidence from Swedish electricity-intensive industries",
+    "authors": "Paramonova, Svetlana; Thollander, Patrik; Ottosson, Mikael",
+    "container": "Renewable and Sustainable Energy Reviews",
+    "year": 2015,
+    "volume": "51",
+    "issue": null,
+    "pages": "472-483",
+    "doi": "10.1016/j.rser.2015.06.012",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Energy related outsourcing - the case of ESCOs in the Swedish pulp and paper industry",
+    "authors": "Thollander, Patrik; Ottosson, Mikael",
+    "container": "First International Technology Management Conference",
+    "year": 2011,
+    "volume": null,
+    "issue": null,
+    "pages": "329-337",
+    "doi": "10.1109/itmc.2011.5995962",
+    "type": "proceedings-article",
+    "publisher": "IEEE"
+   }
+  ]
+ },
+ "kemp2007": {
+  "query": "Kemp Pinch analysis and process integration a user guide on process integration for the efficient use of energy",
+  "hits": [
+   {
+    "title": "<i>Pinch Analysis and Process Integration: A User Guide on Process Integration for the Efficient Use of Energy</i> By Ian C. Kemp, <i>2nd ed.</i>",
+    "authors": "El‐Halwagi, Mahmoud M.",
+    "container": "AIChE Journal",
+    "year": 2008,
+    "volume": "54",
+    "issue": "11",
+    "pages": "3031-3031",
+    "doi": "10.1002/aic.11630",
+    "type": "journal-article",
+    "publisher": "Wiley"
+   },
+   {
+    "title": "Pinch Analysis and Process Integration: a User Guide on Process Integration for the Efficient Use of Energy",
+    "authors": "Garbs, Matthias",
+    "container": "Journal of Cleaner Production",
+    "year": 2016,
+    "volume": "110",
+    "issue": null,
+    "pages": "203",
+    "doi": "10.1016/j.jclepro.2015.10.003",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Data extraction and energy targeting",
+    "authors": "Kemp, Ian C",
+    "container": "Pinch Analysis and Process Integration",
+    "year": 2007,
+    "volume": null,
+    "issue": null,
+    "pages": "41-98",
+    "doi": "10.1016/b978-075068260-2.50008-0",
+    "type": "book-chapter",
+    "publisher": "Elsevier"
+   }
+  ]
+ },
+ "smith2005": {
+  "query": "Smith Chemical Process Design and Integration Wiley",
+  "hits": [
+   {
+    "title": "Process Integration and Heat Exchanger Network",
+    "authors": "",
+    "container": "Chemical Process Engineering",
+    "year": 2022,
+    "volume": null,
+    "issue": null,
+    "pages": "947-1091",
+    "doi": "10.1002/9781119854067.ch9",
+    "type": "other",
+    "publisher": "Wiley"
+   },
+   {
+    "title": "Chemical Kinetics and Reactor Design",
+    "authors": "",
+    "container": "Chemical Process Engineering",
+    "year": 2022,
+    "volume": null,
+    "issue": null,
+    "pages": "1253-1333",
+    "doi": "10.1002/9781119854067.ch11",
+    "type": "other",
+    "publisher": "Wiley"
+   },
+   {
+    "title": "Front Matter",
+    "authors": "",
+    "container": "Chemical Process Engineering",
+    "year": 2022,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.1002/9781119854067.fmatter",
+    "type": "other",
+    "publisher": "Wiley"
+   }
+  ]
+ },
+ "jouhara2018": {
+  "query": "Jouhara Khordehgah Almahmoud Delpech Chauhan Tassou 2018 Waste heat recovery technologies and applications",
+  "hits": [
+   {
+    "title": "Waste heat recovery technologies and applications",
+    "authors": "Jouhara, Hussam; Khordehgah, Navid; Almahmoud, Sulaiman; Delpech, Bertrand; Chauhan, Amisha; Tassou, Savvas A.",
+    "container": "Thermal Science and Engineering Progress",
+    "year": 2018,
+    "volume": "6",
+    "issue": null,
+    "pages": "268-289",
+    "doi": "10.1016/j.tsep.2018.04.017",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Experimental investigation on a flat heat pipe heat exchanger for waste heat recovery in steel industry",
+    "authors": "Jouhara, Hussam; Almahmoud, Sulaiman; Chauhan, Amisha; Delpech, Bertrand; Nannou, Theodora; Tassou, Savvas A.; Llera, Rocio; Lago, Francisco; Arribas, Juan José",
+    "container": "Energy Procedia",
+    "year": 2017,
+    "volume": "123",
+    "issue": null,
+    "pages": "329-334",
+    "doi": "10.1016/j.egypro.2017.07.262",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Experimental and theoretical investigation of a flat heat pipe heat exchanger for waste heat recovery in the steel industry",
+    "authors": "Jouhara, Hussam; Almahmoud, Sulaiman; Chauhan, Amisha; Delpech, Bertrand; Bianchi, Giuseppe; Tassou, Savvas A.; Llera, Rocio; Lago, Francisco; Arribas, Juan José",
+    "container": "Energy",
+    "year": 2017,
+    "volume": "141",
+    "issue": null,
+    "pages": "1928-1939",
+    "doi": "10.1016/j.energy.2017.10.142",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   }
+  ]
+ },
+ "schlosser2020": {
+  "query": "Schlosser Jesper Vogelsang Walmsley Arpagaus Hesselbach 2020 Large-scale heat pumps applications potentials energy intensive industries",
+  "hits": [
+   {
+    "title": "Large-scale heat pumps: Applications, performance, economic feasibility and industrial integration",
+    "authors": "Schlosser, F.; Jesper, M.; Vogelsang, J.; Walmsley, T.G.; Arpagaus, C.; Hesselbach, J.",
+    "container": "Renewable and Sustainable Energy Reviews",
+    "year": 2020,
+    "volume": "133",
+    "issue": null,
+    "pages": "110219",
+    "doi": "10.1016/j.rser.2020.110219",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Large-scale heat pumps: Uptake and performance modelling of market-available devices",
+    "authors": "Jesper, Mateo; Schlosser, Florian; Pag, Felix; Walmsley, Timothy Gordon; Schmitt, Bastian; Vajen, Klaus",
+    "container": "Renewable and Sustainable Energy Reviews",
+    "year": 2021,
+    "volume": "137",
+    "issue": null,
+    "pages": "110646",
+    "doi": "10.1016/j.rser.2020.110646",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Heat Pump Bridge Analysis Using the Modified Energy Transfer Diagram",
+    "authors": "Schlosser, Florian; Wiebe, Heinrich; Walmsley, Timothy G.; Atkins, Martin J.; Walmsley, Michael R. W.; Hesselbach, Jens",
+    "container": "Energies",
+    "year": 2020,
+    "volume": "14",
+    "issue": "1",
+    "pages": "137",
+    "doi": "10.3390/en14010137",
+    "type": "journal-article",
+    "publisher": "MDPI AG"
+   }
+  ]
+ },
+ "arpagaus2018": {
+  "query": "Arpagaus Bless Uhlmann Schiffmann Bertsch 2018 High temperature heat pumps market overview state of the art",
+  "hits": [
+   {
+    "title": "High temperature heat pumps: Market overview, state of the art, research status, refrigerants, and application potentials",
+    "authors": "Arpagaus, Cordin; Bless, Frédéric; Uhlmann, Michael; Schiffmann, Jürg; Bertsch, Stefan S.",
+    "container": "Energy",
+    "year": 2018,
+    "volume": "152",
+    "issue": null,
+    "pages": "985-1010",
+    "doi": "10.1016/j.energy.2018.03.166",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Multi-temperature heat pumps: A literature review",
+    "authors": "Arpagaus, Cordin; Bless, Frédéric; Schiffmann, Jürg; Bertsch, Stefan S.",
+    "container": "International Journal of Refrigeration",
+    "year": 2016,
+    "volume": "69",
+    "issue": null,
+    "pages": "437-465",
+    "doi": "10.1016/j.ijrefrig.2016.05.014",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "High‐Temperature Heat Pumps for Industrial Use",
+    "authors": "Bever, Paul‐Michael; Bless, Frédéric; Arpagaus, Cordin; Bertsch, Stefan S.",
+    "container": "Chemie Ingenieur Technik",
+    "year": 2024,
+    "volume": "96",
+    "issue": "8",
+    "pages": "1071-1084",
+    "doi": "10.1002/cite.202300241",
+    "type": "journal-article",
+    "publisher": "Wiley"
+   }
+  ]
+ },
+ "brunke2014": {
+  "query": "Brunke Johansson Thollander 2014 Empirical investigation of barriers and drivers to the adoption of energy conservation measures energy management practices Swedish iron steel",
+  "hits": [
+   {
+    "title": "Empirical investigation of barriers and drivers to the adoption of energy conservation measures, energy management practices and energy services in the Swedish iron and steel industry",
+    "authors": "Brunke, Jean-Christian; Johansson, Maria; Thollander, Patrik",
+    "container": "Journal of Cleaner Production",
+    "year": 2014,
+    "volume": "84",
+    "issue": null,
+    "pages": "509-525",
+    "doi": "10.1016/j.jclepro.2014.04.078",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Barriers to and Drivers of Energy Management in Swedish SMEs",
+    "authors": "Jalo, Noor; Johansson, Ida; Andrei, Mariana; Nehler, Therese; Thollander, Patrik",
+    "container": "Energies",
+    "year": 2021,
+    "volume": "14",
+    "issue": "21",
+    "pages": "6925",
+    "doi": "10.3390/en14216925",
+    "type": "journal-article",
+    "publisher": "MDPI AG"
+   },
+   {
+    "title": "Drivers and Barriers for Efficient Energy Management Practices in Energy-Intensive Industries: A Case-Study of Iron and Steel Sector",
+    "authors": "Ahmad, Iftikhar; Arif, Muhammad Salman; Cheema, Izzat Iqbal; Thollander, Patrik; Khan, Masroor Ahmed",
+    "container": "Sustainability",
+    "year": 2020,
+    "volume": "12",
+    "issue": "18",
+    "pages": "7703",
+    "doi": "10.3390/su12187703",
+    "type": "journal-article",
+    "publisher": "MDPI AG"
+   }
+  ]
+ },
+ "kosmadakis2019": {
+  "query": "Kosmadakis 2019 Estimating the potential of industrial high-temperature heat pumps for exploiting waste heat in EU industries",
+  "hits": [
+   {
+    "title": "Estimating the potential of industrial (high-temperature) heat pumps for exploiting waste heat in EU industries",
+    "authors": "Kosmadakis, George",
+    "container": "Applied Thermal Engineering",
+    "year": 2019,
+    "volume": "156",
+    "issue": null,
+    "pages": "287-298",
+    "doi": "10.1016/j.applthermaleng.2019.04.082",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Development of High Temperature Heat Pumps for Industrial Waste Heat Recovery",
+    "authors": ", ; Mateu Royo, Carlos",
+    "container": "",
+    "year": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.6035/14107.2021.744033",
+    "type": "dissertation",
+    "publisher": "Universitat Jaume I"
+   },
+   {
+    "title": "Low-Carbon Industrial Heating in the EU and UK: Integrating Waste Heat Recovery, High-Temperature Heat Pumps, and Hydrogen Technologies",
+    "authors": "Niknam, Pouriya H.",
+    "container": "Energies",
+    "year": 2025,
+    "volume": "18",
+    "issue": "16",
+    "pages": "4313",
+    "doi": "10.3390/en18164313",
+    "type": "journal-article",
+    "publisher": "MDPI AG"
+   }
+  ]
+ },
+ "atkins2010": {
+  "query": "Atkins Walmsley Morrison 2010 Integration of solar thermal for improved energy efficiency in low-temperature-pinch industrial processes",
+  "hits": [
+   {
+    "title": "Integration of solar thermal for improved energy efficiency in low-temperature-pinch industrial processes",
+    "authors": "Atkins, Martin J.; Walmsley, Michael R.W.; Morrison, Andrew S.",
+    "container": "Energy",
+    "year": 2010,
+    "volume": "35",
+    "issue": "5",
+    "pages": "1867-1873",
+    "doi": "10.1016/j.energy.2009.06.039",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Integration options for solar thermal with low temperature industrial heat recovery loops",
+    "authors": "Walmsley, Timothy G.; Walmsley, Michael R.W.; Tarighaleslami, Amir H.; Atkins, Martin J.; Neale, James R.",
+    "container": "Energy",
+    "year": 2015,
+    "volume": "90",
+    "issue": null,
+    "pages": "113-121",
+    "doi": "10.1016/j.energy.2015.05.080",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Integration of industrial solar and gaseous waste heat into heat recovery loops using constant and variable temperature storage",
+    "authors": "Walmsley, Timothy G.; Walmsley, Michael R.W.; Atkins, Martin J.; Neale, James R.",
+    "container": "Energy",
+    "year": 2014,
+    "volume": "75",
+    "issue": null,
+    "pages": "53-67",
+    "doi": "10.1016/j.energy.2014.01.103",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   }
+  ]
+ },
+ "bunse2011": {
+  "query": "Bunse Vodicka Schonsleben Brulhart Ernst 2011 Integrating energy efficiency performance in production management gap analysis",
+  "hits": [
+   {
+    "title": "Integrating energy efficiency performance in production management – gap analysis between industrial needs and scientific literature",
+    "authors": "Bunse, Katharina; Vodicka, Matthias; Schönsleben, Paul; Brülhart, Marc; Ernst, Frank O.",
+    "container": "Journal of Cleaner Production",
+    "year": 2011,
+    "volume": "19",
+    "issue": "6-7",
+    "pages": "667-679",
+    "doi": "10.1016/j.jclepro.2010.11.011",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   },
+   {
+    "title": "Evaluating Energy Efficiency Improvements in Manufacturing Processes",
+    "authors": "Bunse, Katharina; Sachs, Julia; Vodicka, Matthias",
+    "container": "IFIP Advances in Information and Communication Technology",
+    "year": 2010,
+    "volume": null,
+    "issue": null,
+    "pages": "19-26",
+    "doi": "10.1007/978-3-642-16358-6_3",
+    "type": "book-chapter",
+    "publisher": "Springer Berlin Heidelberg"
+   },
+   {
+    "title": "The changing concept of sustainability and economic opportunities for energy-intensive industries",
+    "authors": "Schönsleben, P.; Vodicka, M.; Bunse, K.; Ernst, F.O.",
+    "container": "CIRP Annals",
+    "year": 2010,
+    "volume": "59",
+    "issue": "1",
+    "pages": "477-480",
+    "doi": "10.1016/j.cirp.2010.03.121",
+    "type": "journal-article",
+    "publisher": "Elsevier BV"
+   }
+  ]
+ },
+ "fernandezlinnhoff": {
+  "query": "Linnhoff Flower 1978 Synthesis of heat exchanger networks systematic generation of energy optimal networks",
+  "hits": [
+   {
+    "title": "Synthesis of heat exchanger networks: I. Systematic generation of energy optimal networks",
+    "authors": "Linnhoff, Bodo; Flower, John R.",
+    "container": "AIChE Journal",
+    "year": 1978,
+    "volume": "24",
+    "issue": "4",
+    "pages": "633-642",
+    "doi": "10.1002/aic.690240411",
+    "type": "journal-article",
+    "publisher": "Wiley"
+   },
+   {
+    "title": "Synthesis of heat exchanger networks: II. Evolutionary generation of networks with various criteria of optimality",
+    "authors": "Linnhoff, Bodo; Flower, John R.",
+    "container": "AIChE Journal",
+    "year": 1978,
+    "volume": "24",
+    "issue": "4",
+    "pages": "642-654",
+    "doi": "10.1002/aic.690240412",
+    "type": "journal-article",
+    "publisher": "Wiley"
+   },
+   {
+    "title": "Closed-Loop Energy Flow Redistribution for Optimal Operation of Heat Exchanger Networks",
+    "authors": "",
+    "container": "",
+    "year": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.1021/acs.iecr.3c00776.s001",
+    "type": "component",
+    "publisher": "American Chemical Society (ACS)"
+   }
+  ]
+ },
+ "townsend1983": {
+  "query": "Townsend Linnhoff 1983 Heat and power networks in process design criteria for placement of heat engines and heat pumps",
+  "hits": [
+   {
+    "title": "Heat and power networks in process design. Part I: Criteria for placement of heat engines and heat pumps in process networks",
+    "authors": "Townsend, D. W.; Linnhoff, Bodo",
+    "container": "AIChE Journal",
+    "year": 1983,
+    "volume": "29",
+    "issue": "5",
+    "pages": "742-748",
+    "doi": "10.1002/aic.690290508",
+    "type": "journal-article",
+    "publisher": "Wiley"
+   },
+   {
+    "title": "Heat and power networks in process design. Part II: Design procedure for equipment selection and process matching",
+    "authors": "Townsend, D. W.; Linnhoff, Bodo",
+    "container": "AIChE Journal",
+    "year": 1983,
+    "volume": "29",
+    "issue": "5",
+    "pages": "748-771",
+    "doi": "10.1002/aic.690290509",
+    "type": "journal-article",
+    "publisher": "Wiley"
+   },
+   {
+    "title": "Rules for the Design of Multistage, Absorption Heat Pumps, Heat Transformers, Vapor-Compression Heat Pumps, Heat Engines, and Cascades",
+    "authors": "Alefeld, Georg; Radermacher, Reinhard",
+    "container": "Heat Conversion Systems",
+    "year": 2023,
+    "volume": null,
+    "issue": null,
+    "pages": "123-132",
+    "doi": "10.1201/9781003418306-5",
+    "type": "book-chapter",
+    "publisher": "CRC Press"
+   }
+  ]
+ },
+ "yin2006": {
+  "query": "Yin 2018 Case study research and applications design and methods",
+  "hits": [
+   {
+    "title": "Conceptualization of Clinical Study Design",
+    "authors": "Prasad, Pratibha; Khanam, Masuma",
+    "container": "Biostatistical Methods and Applications in Health Research",
+    "year": 2025,
+    "volume": null,
+    "issue": null,
+    "pages": "233-251",
+    "doi": "10.4324/9781032701004-17",
+    "type": "book-chapter",
+    "publisher": "Routledge"
+   },
+   {
+    "title": "Theoretical Grounding in Case Study Research",
+    "authors": "Hamilton, Lorna; Tsakalou, Dimitra",
+    "container": "Building Research Design in Education",
+    "year": 2018,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.5040/9781350019539.ch-006",
+    "type": "other",
+    "publisher": "Bloomsbury Publishing Plc"
+   },
+   {
+    "title": "Yin, R. K. (2009). Case study research: Design and methods (4th Ed.). Thousand Oaks, CA: Sage.",
+    "authors": "Aberdeen, Trudie",
+    "container": "The Canadian Journal of Action Research",
+    "year": 2013,
+    "volume": "14",
+    "issue": "1",
+    "pages": "69-71",
+    "doi": "10.33524/cjar.v14i1.73",
+    "type": "journal-article",
+    "publisher": "Nipissing University Library"
+   }
+  ]
+ }
+}

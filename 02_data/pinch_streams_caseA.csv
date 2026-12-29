@@ -1,0 +1,14 @@
+stream,type,T_supply_C,T_target_C,CP_kW_per_K,description,basis,duty_kW,data_status
+H1,hot,85,70,20.0,"Polymerisation reactor jacket cooling (exothermic reaction, time-averaged)",Assumption; exothermic batch polymerisation with cooling demand described in S12,300.0,ILLUSTRATIVE ASSUMPTION - not company data
+H2,hot,80,30,6.0,Batch product cool-down before filling,Assumption; generic batch practice (Kemp 2007),300.0,ILLUSTRATIVE ASSUMPTION - not company data
+H3,hot,190,100,2.5,Clean flue gas downstream of thermal oxidiser (RTO/TNV),Assumption; oxidisers described in S01 p.21 and S09 p.20; 188 °C level cf. Worlée EnEfG entry 6D30,225.0,ILLUSTRATIVE ASSUMPTION - not company data
+H4,hot,90,60,1.9,Air-compressor oil/after-cooler heat,"Assumption; cf. Worlée EnEfG entry 6L10CN04 (90 °C, 56 kW)",57.0,ILLUSTRATIVE ASSUMPTION - not company data
+H5,hot,82,80,75.0,Solvent (IPA) distillate condenser (approx. isothermal condensation),Assumption; atmospheric IPA distillation described in S01 p.21,150.0,ILLUSTRATIVE ASSUMPTION - not company data
+H6,hot,160,90,1.7,Steam-boiler flue gas (economiser potential),Assumption; gas-fired boiler,119.0,ILLUSTRATIVE ASSUMPTION - not company data
+H7,hot,220,120,2.4,Cooling of alkyd/polyester resin melt after esterification (before thinning),Assumption; polyester/alkyd resin production (S01 p.7),240.0,ILLUSTRATIVE ASSUMPTION - not company data
+C1,cold,15,80,5.0,Make-up of aqueous preparatory solution (water/PVA) to reactor start temperature,Assumption; process step described in S12,325.0,ILLUSTRATIVE ASSUMPTION - not company data
+C2,cold,20,60,3.0,Pre-heating of monomer pre-emulsion feed,Assumption,120.0,ILLUSTRATIVE ASSUMPTION - not company data
+C3,cold,12,70,3.0,Hot water for container/IBC washing plant,Assumption; washing plant described in S12,174.0,ILLUSTRATIVE ASSUMPTION - not company data
+C4,cold,50,70,6.0,Space-heating / building hot-water loop (annual average),Assumption,120.0,ILLUSTRATIVE ASSUMPTION - not company data
+C5,cold,150,235,4.0,Alkyd/polyester resin reactor heat-up (thermal-oil service),Assumption; polyester/alkyd resins (S01 p.7),340.0,ILLUSTRATIVE ASSUMPTION - not company data
+C6,cold,15,105,1.2,Boiler feed-water pre-heating,Assumption,108.0,ILLUSTRATIVE ASSUMPTION - not company data

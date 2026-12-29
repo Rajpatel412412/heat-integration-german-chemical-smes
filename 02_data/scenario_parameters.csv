@@ -1,0 +1,23 @@
+parameter,value
+gas_price_eur_per_mwh,63.3
+elec_price_eur_per_mwh,197.07
+boiler_efficiency,0.9
+operating_hours,6000.0
+recovery_effectiveness,0.8
+capex_eur_per_kw_recovered,600.0
+capex_fixed_eur_per_kw,250.0
+hx_cost_eur_per_m2_installed,3750.0
+U_kW_per_m2K,0.5
+interest_rate,0.08
+lifetime_years,15.0
+maintenance_share_of_capex,0.03
+retrofit_allowance,0.3
+pump_aux_elec_share,0.01
+co2_price_eur_t,55.0
+dTmin_K,10.0
+gas_price,63.3
+elec_price,197.07
+ef_gas,0.201
+ef_el,0.353
+"gas_price_band_10k_100kGJ (Cases B, C, E)",71.1
+"gas_price_band_1k_10kGJ (Cases C, D)",84.95
